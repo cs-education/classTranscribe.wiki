@@ -1,0 +1,1 @@
+## How to develop and contribute to the ClassTranscribe
