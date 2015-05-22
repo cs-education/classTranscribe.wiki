@@ -1,8 +1,7 @@
-## People
-### Origins
+## Origins
 Class Transcribe was created by Bob Ren in 2015 as part of a University of Illinois reserach project with Hasegawa-Johnson, Mark and Lawrence Angrave at Beckman Institute and Department of Computer Science respectively.
 
-### Contributors
+## Contributors
 
 We would like to acknowledge the help of Oliver Melvin and Surtai Han during early development and initial testing.
 
