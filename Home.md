@@ -6,6 +6,7 @@ Welcome to the classTranscribe wiki!
 
 [[Developer Guide]] - How to develop and contribute to the ClassTranscribe
 
+[[Education and Transcription Research]] - Academic perspectives on class transcription
 
 
 
